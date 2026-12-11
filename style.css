@@ -10,5 +10,31 @@
 .logo span {
     color: #d4af37;
 }
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.brand:hover .brand-logo {
+    transform: scale(1.1);
+}
+
+.brand-name {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
 @media(max-width:760px){.site-header{height:72px;padding:0 22px}.brand-name{font-size:9px}.menu-toggle{display:flex;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{display:block;width:23px;height:1px;background:#e6c47c}.nav-links{display:none;position:absolute;top:71px;left:0;right:0;padding:24px;background:#0d0f15;border-bottom:1px solid var(--line);flex-direction:column;gap:23px;align-items:flex-start}.nav-links.open{display:flex}.section-wrap{padding-left:22px;padding-right:22px}.hero{grid-template-columns:1fr;padding-top:70px;padding-bottom:95px;min-height:auto}.hero h1{font-size:76px;letter-spacing:-5px}.hero-art{height:400px;margin-top:35px}.hero-card{height:340px;width:300px}.monogram{font-size:155px;top:92px}.orbit-a{width:360px}.orbit-b{width:390px}.chip-code{right:2%}.chip-light{left:0}.scroll-cue{left:22px;bottom:25px}.section{padding-top:80px;padding-bottom:80px}.about-grid{grid-template-columns:1fr;gap:25px}.stats-row{margin-top:40px}.section-heading{display:block}.section-heading>p{margin-top:18px}.skill-grid,.project-grid{grid-template-columns:1fr}.skill-card{min-height:0}.project-visual{height:210px}.contact-panel{padding:42px 27px}.contact-decoration{right:-10%;top:25%}.contact-bottom{align-items:flex-start;gap:25px;flex-direction:column}.footer-socials{flex-wrap:wrap;gap:18px}.site-footer{padding:24px 22px;gap:15px;flex-wrap:wrap}.site-footer>span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}.reveal{opacity:1;transform:none}}
